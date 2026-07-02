@@ -1,0 +1,285 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Chillout - лаундж-бар в Семее</title>
+    <meta
+      name="description"
+      content="Chillout - лаундж-бар 21+ в Семее: дымная атмосфера, приглушенный свет, коктейли, чайная карта и бронирование столов на ул. Гагарина, 170."
+    />
+    <meta property="og:title" content="Chillout - лаундж-бар в Семее" />
+    <meta
+      property="og:description"
+      content="Премиальная лаундж-атмосфера 21+, ул. Гагарина, 170, 2 этаж. Ежедневно 12:00-02:00."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="./assets/images/hero-lounge.png" />
+    <meta name="theme-color" content="#080807" />
+    <link rel="preload" href="./assets/images/hero-lounge.png" as="image" />
+    <link rel="stylesheet" href="./assets/fonts/fonts.css" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="age-gate" data-age-gate>
+      <div class="age-gate__backdrop"></div>
+      <div class="age-gate__panel">
+        <span class="eyebrow">Chillout / 21+</span>
+        <h2>Вам есть 21?</h2>
+        <p>Вход на сайт лаундж-бара только для гостей старше 21 года.</p>
+        <div class="age-gate__actions">
+          <button class="button button--amber magnetic" type="button" data-age-yes>Да, мне есть 21</button>
+          <button class="button button--ghost" type="button" data-age-no>Нет</button>
+        </div>
+        <small data-age-message>Мы бережно относимся к правилам заведения.</small>
+      </div>
+    </div>
+
+    <div class="cursor" aria-hidden="true">
+      <span class="cursor__dot"></span>
+      <span class="cursor__ring"><span data-cursor-text></span></span>
+    </div>
+    <div class="menu-preview" data-menu-preview aria-hidden="true"></div>
+
+    <div class="ambient" aria-hidden="true">
+      <span class="ambient__orb ambient__orb--violet"></span>
+      <span class="ambient__orb ambient__orb--amber"></span>
+      <span class="ambient__orb ambient__orb--soft"></span>
+    </div>
+
+    <header class="site-header" data-reveal>
+      <a class="brand" href="#hero" data-cursor-label="CHILL">
+        <svg class="brand__mark" viewBox="0 0 64 64" aria-hidden="true">
+          <circle cx="32" cy="32" r="28" fill="none" stroke="currentColor" stroke-width="1.5" />
+          <path d="M18 39c10 8 27 6 30-5M18 25c8-8 24-8 30 2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+          <path d="M25 20c4 8 4 16 0 24M39 20c-4 8-4 16 0 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" opacity=".75" />
+        </svg>
+        <span>Chillout</span>
+      </a>
+      <nav class="nav" aria-label="Основная навигация">
+        <a href="#about" data-cursor-label="🛋 ЗОНА">Атмосфера</a>
+        <a href="#zones" data-cursor-label="✨ ВЫБОР">Зоны</a>
+        <a href="#menu" data-cursor-label="🍸 МИКС">Меню</a>
+        <a href="#booking" data-cursor-label="📍 БРОНЬ">Бронь</a>
+      </nav>
+      <a class="button button--small button--violet magnetic" href="#booking">Забронировать</a>
+    </header>
+
+    <main>
+      <section class="hero" id="hero" data-cursor-label="🌫 ДЫМ">
+        <div class="hero__image" aria-hidden="true"></div>
+        <canvas class="smoke-canvas" data-smoke></canvas>
+        <div class="hero__overlay"></div>
+        <div class="hero__content">
+          <div class="hero__copy" data-reveal>
+            <span class="eyebrow">Семей / lounge bar / 21+</span>
+            <h1>CHILLOUT</h1>
+            <p>
+              Атмосфера дыма, приглушенного света и мягкого янтарного ритма для вечеров, которые не нужно ускорять.
+            </p>
+            <div class="hero__actions">
+              <a class="button button--amber magnetic" href="#booking">Забронировать стол</a>
+              <a class="button button--line magnetic" href="#menu">Смотреть меню</a>
+            </div>
+          </div>
+        </div>
+        <div class="hero__facts" data-reveal>
+          <div class="fact">
+            <span>Адрес</span>
+            <strong>Гагарина, 170<br />2 этаж</strong>
+          </div>
+          <div class="fact">
+            <span>Сегодня</span>
+            <strong>12:00-02:00</strong>
+            <em class="status" data-status>Проверяем</em>
+          </div>
+          <a class="fact fact--link" href="tel:+77083103486">
+            <span>Телефон</span>
+            <strong>+7 (708) 310-34-86</strong>
+          </a>
+        </div>
+        <a class="scroll-cue" href="#about" aria-label="Прокрутить ниже">
+          <span></span>
+        </a>
+      </section>
+
+      <section class="section about" id="about" data-cursor-label="🛋 ЗОНА">
+        <div class="section__label" data-reveal>
+          <span>01</span>
+          <p>О нас / Атмосфера</p>
+        </div>
+        <div class="about__grid">
+          <div class="about__text" data-reveal>
+            <span class="eyebrow">Chillout, где время замедляется</span>
+            <h2>Мягкий свет, плотный дым и спокойная роскошь без лишнего шума.</h2>
+            <p>
+              Chillout создан для гостей, которым важны приватность, вкус и настроение. Здесь вечер собирается из деталей:
+              янтарного света на черном мраморе, медленного дыма, глубоких диванов и коктейлей, которые раскрываются без спешки.
+            </p>
+            <div class="about__meta">
+              <span>4.9 ★ / 428 оценок</span>
+              <span>Вход строго 21+</span>
+            </div>
+          </div>
+          <div class="about__visual" data-reveal data-delay="1">
+            <img src="./assets/images/interior-portrait.png" alt="Интерьер лаундж-бара Chillout в дымчатом свете" />
+            <span class="age-badge">21+</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="section zones" id="zones" data-cursor-label="✨ ВЫБОР">
+        <div class="section__label" data-reveal>
+          <span>02</span>
+          <p>Собери свой chill</p>
+        </div>
+        <div class="zones__grid">
+          <div class="zones__copy" data-reveal>
+            <h2>Выберите посадку под настроение вечера.</h2>
+            <p>
+              Наведите на схему: мягкие диваны для длинных разговоров, барная стойка для динамики и приватная зона для тихого круга.
+            </p>
+            <div class="promo-strip">
+              <span>day offer</span>
+              <strong>Коктейль + чай = 3 490</strong>
+              <em>12:00-17:00</em>
+            </div>
+          </div>
+          <div class="lounge-map" data-reveal data-delay="1" aria-label="Визуальный выбор зоны лаунджа">
+            <button class="zone zone--sofa is-active" type="button" data-zone="soft" data-cursor-label="🛋 ДИВАН">
+              <span>Мягкие диваны</span>
+            </button>
+            <button class="zone zone--bar" type="button" data-zone="bar" data-cursor-label="🍸 БАР">
+              <span>Барная стойка</span>
+            </button>
+            <button class="zone zone--private" type="button" data-zone="private" data-cursor-label="🔒 VIP">
+              <span>Приватная зона</span>
+            </button>
+            <div class="map-line map-line--one"></div>
+            <div class="map-line map-line--two"></div>
+            <div class="zone-info">
+              <span data-zone-kicker>Мягкая посадка</span>
+              <strong data-zone-title>Для неспешного вечера</strong>
+              <p data-zone-text>Глубокие диваны, приглушенный свет и лучший ракурс на дымную атмосферу зала.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section menu" id="menu" data-cursor-label="🍸 МИКС">
+        <div class="section__label" data-reveal>
+          <span>03</span>
+          <p>Меню / Hover reveal</p>
+        </div>
+        <div class="menu__head" data-reveal>
+          <h2>Фирменные позиции</h2>
+          <p>Наводите на строки меню: превью следует за курсором и раскрывает настроение вкуса.</p>
+        </div>
+        <div class="offer-card" data-reveal>
+          <span>до 17:00</span>
+          <strong>Коктейль + чай = 3 490</strong>
+          <em>дневная акция каждый день</em>
+        </div>
+        <div class="menu-list" data-reveal>
+          <article class="menu-row" data-preview="./assets/images/menu-cocktail.png">
+            <span>01</span>
+            <h3>Violet Smoke Sour</h3>
+            <p>ежевика / цитрус / дымный биттер</p>
+            <strong>3 490</strong>
+          </article>
+          <article class="menu-row" data-preview="./assets/images/menu-cocktail.png">
+            <span>02</span>
+            <h3>Amber Negroni</h3>
+            <p>джин / вермут / апельсиновый янтарь</p>
+            <strong>3 900</strong>
+          </article>
+          <article class="menu-row" data-preview="./assets/images/menu-tea.png">
+            <span>03</span>
+            <h3>Eastern Tea Ceremony</h3>
+            <p>черный чай / специи / сухофрукты</p>
+            <strong>2 400</strong>
+          </article>
+          <article class="menu-row" data-preview="./assets/images/menu-tea.png">
+            <span>04</span>
+            <h3>Jasmine Velvet</h3>
+            <p>зеленый чай / жасмин / медовый тон</p>
+            <strong>2 200</strong>
+          </article>
+          <article class="menu-row" data-preview="./assets/images/menu-snacks.png">
+            <span>05</span>
+            <h3>Black Marble Snacks</h3>
+            <p>сыр / оливки / цитрусовая сальса</p>
+            <strong>4 200</strong>
+          </article>
+          <article class="menu-row" data-preview="./assets/images/menu-snacks.png">
+            <span>06</span>
+            <h3>Late Night Plate</h3>
+            <p>теплые закуски / соус / травы</p>
+            <strong>4 800</strong>
+          </article>
+        </div>
+      </section>
+
+      <section class="section booking" id="booking" data-cursor-label="📍 БРОНЬ">
+        <div class="section__label" data-reveal>
+          <span>04</span>
+          <p>Бронирование</p>
+        </div>
+        <div class="booking__grid">
+          <div class="booking__copy" data-reveal>
+            <span class="eyebrow">WhatsApp booking</span>
+            <h2>Оставьте данные, и мы соберем сообщение для брони.</h2>
+            <p>Администратор Chillout получит заявку в WhatsApp: имя, телефон, дату и количество гостей.</p>
+            <div class="booking-note">
+              <strong>21+</strong>
+              <span>Вход строго для гостей старше 21 года.</span>
+            </div>
+          </div>
+          <form class="booking-form" data-booking-form data-reveal data-delay="1">
+            <label class="field">
+              <input name="name" type="text" placeholder=" " autocomplete="name" required />
+              <span>Имя</span>
+            </label>
+            <label class="field">
+              <input name="phone" type="tel" placeholder=" " autocomplete="tel" required />
+              <span>Телефон</span>
+            </label>
+            <label class="field">
+              <input name="date" type="datetime-local" placeholder=" " required />
+              <span>Дата и время</span>
+            </label>
+            <label class="field">
+              <input name="guests" type="number" min="1" max="16" placeholder=" " required />
+              <span>Кол-во гостей</span>
+            </label>
+            <button class="button button--amber magnetic" type="submit">Отправить в WhatsApp</button>
+            <p class="form-hint">ул. Гагарина, 170, 2 этаж / ежедневно 12:00-02:00</p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer" data-reveal>
+      <a class="brand" href="#hero" data-cursor-label="CHILL">
+        <svg class="brand__mark" viewBox="0 0 64 64" aria-hidden="true">
+          <circle cx="32" cy="32" r="28" fill="none" stroke="currentColor" stroke-width="1.5" />
+          <path d="M18 39c10 8 27 6 30-5M18 25c8-8 24-8 30 2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+        </svg>
+        <span>Chillout</span>
+      </a>
+      <div>
+        <span>Семей</span>
+        <strong>ул. Гагарина, 170, 2 этаж</strong>
+      </div>
+      <div>
+        <span>Ежедневно</span>
+        <strong>12:00-02:00</strong>
+      </div>
+      <a href="https://www.instagram.com/chillout_semey" target="_blank" rel="noreferrer">@chillout_semey</a>
+      <span class="footer__age">21+</span>
+      <p>© 2026 Chillout</p>
+    </footer>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
